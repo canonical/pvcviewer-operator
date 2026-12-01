@@ -23,7 +23,7 @@ resources:
     description: Backing OCI image
     # Temporary ambient build from canonical/kubeflow-notebooks commit 2618bf8542fbaae6fcd323216fd719dbe24b0f0b0.
     # TODO: Replace with the final rock tagged 1.11.1-ambient.
-    upstream-source: docker.io/nohaihab/pvcviewer-controller:tmp-v1.11.1-ambient-2618bf8
+    upstream-source: docker.io/charmedkubeflow/pvcviewer-controller:1.11.1-ambient-77b6fb7-20261201052203
 requires:
   logging:
     interface: loki_push_api
