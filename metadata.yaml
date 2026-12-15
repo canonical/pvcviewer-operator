@@ -20,7 +20,7 @@ resources:
   oci-image:
     type: oci-image
     description: Backing OCI image
-    upstream-source: docker.io/charmedkubeflow/pvcviewer-controller:1.11.1-ambient-3ccf8fa-20261211173914
+    upstream-source: docker.io/charmedkubeflow/pvcviewer-controller:1.11.1-ambient-07976de-20261215112047
 requires:
   logging:
     interface: loki_push_api
